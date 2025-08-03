@@ -1,0 +1,20 @@
+<div  class="row-1">
+   
+    <!-- Trying the @Input and @Output for parent and child relations -->
+    <div>
+      <h3 >Name is coming from the parent component : {{name}}</h3>
+    </div>
+
+    <div>
+      <input #newGenderEvent type="text" placeholder="Enter the gender">
+      <button (click)="addGender(newGenderEvent.value)"> Add to parent list </button>
+    </div>
+
+    <app-maleuser [usertype] ="maleUser">  </app-maleuser>
+    <app-femaleuser [usertype] ="femaleUser"> </app-femaleuser>
+
+
+
+
+
+</div>
