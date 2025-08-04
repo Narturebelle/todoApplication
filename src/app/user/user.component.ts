@@ -13,6 +13,7 @@ import { FemaleuserComponent } from './femaleuser/femaleuser.component';
 })
 export class UserComponent {
 
+  listOfFruits:string[] = ['mango','apple'];
   @Input() name:string="" ;
   @Output() newGender = new EventEmitter<string>();
   maleUser:string ="maleUSer";
@@ -22,6 +23,10 @@ export class UserComponent {
   addGender(newGenderEvent:string){
     console.log("I am in user component :", newGenderEvent)
     this.newGender.emit(newGenderEvent);
+  }
+
+  addNewFruitIntoList(newFruit:string){
+  this.listOfFruits.push(newFruit);
   }
 
 

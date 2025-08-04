@@ -10,8 +10,14 @@
       <button (click)="addGender(newGenderEvent.value)"> Add to parent list </button>
     </div>
 
-    <app-maleuser [usertype] ="maleUser">  </app-maleuser>
-    <app-femaleuser [usertype] ="femaleUser"> </app-femaleuser>
+    <app-maleuser (newFruit) = "addNewFruitIntoList($event)"> </app-maleuser>
+    <div *ngFor = "let listOfFruit of listOfFruits">
+      <li>
+          {{listOfFruit}}
+      </li>
+    </div>
+    
+    <app-femaleuser> </app-femaleuser>
 
 
 
